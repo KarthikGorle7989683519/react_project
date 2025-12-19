@@ -12,7 +12,7 @@ function App() {
   });
   const [editing, setEditing] = useState(false);
 
-  const API_URL = 'https://jsonplaceholder.typicode.com/posts';
+  const API_URL = 'http://localhost:3000/posts';
 
   // CREATE: Add new post
   const addPost = async () => {
