@@ -19,7 +19,7 @@ function App() {
     const newPost = {
       title: currentPost.title,
       body: currentPost.body,
-      userId: currentPost.userId
+      //userId: currentPost.userId
     };
 
     try {
@@ -49,7 +49,7 @@ function App() {
         id: currentPost.id,
         title: currentPost.title,
         body: currentPost.body,
-        userId: currentPost.userId
+        //userId: currentPost.userId
       });
       
       setPosts(posts.map(post => 
